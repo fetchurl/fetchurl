@@ -1,4 +1,4 @@
-FROM jdxcode/mise:latest AS builder
+FROM jdxcode/mise:2026.12.9-debian AS builder
 
 WORKDIR /app
 COPY go.mod go.sum mise.toml ./
