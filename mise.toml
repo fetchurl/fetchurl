@@ -1,17 +1,16 @@
 [tools]
 go = "1.27.4"
 "go:golang.org/x/tools/gopls" = "0.21.0"
-"github:lucasew/workspaced" = "0.1.2"
+"github:lewtec/modot" = "0.20.4"
 svu = "3.4.4"
 
 [tasks.lint]
 description = "Run all linters"
-run = "workspaced codebase lint"
+run = "modot codebase lint"
 
 [tasks.fmt]
-depends = ["fmt:*"]
 description = "Format all code"
-run = "workspaced codebase format"
+run = "modot codebase format"
 
 [tasks.test]
 run = "go test -v ./..."
