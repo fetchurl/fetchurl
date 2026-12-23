@@ -1,5 +1,5 @@
 [tools]
-go = "1.27.4"
+go = "1.27.5"
 "go:golang.org/x/tools/gopls" = "0.21.0"
 "github:lewtec/modot" = "0.20.6"
 svu = "3.4.4"
